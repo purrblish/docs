@@ -1,0 +1,27 @@
+---
+import "@assets/css/main.css";
+
+interface LayoutFrontmatter {
+  title?: string;
+}
+
+interface Props extends LayoutFrontmatter {
+  frontmatter?: LayoutFrontmatter;
+}
+
+const { title } = Object.assign({}, Astro.props.frontmatter, Astro.props);
+
+const fullTitle = title ? `${title} - purrblish` : "purrblish";
+---
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

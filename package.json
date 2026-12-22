@@ -1,0 +1,20 @@
+{
+  "name": "purrblish-docs",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "astro": "astro",
+    "build": "astro check && astro build",
+    "dev": "astro dev",
+    "lint": "prettier --write '**/*.{astro,js,ts,json,mjs,css,md}' && astro check && tsc",
+    "preview": "astro preview",
+    "start": "astro dev"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "7.5.3",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2"
+  }
+}

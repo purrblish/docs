@@ -1,0 +1,6 @@
+.astro/
+.env
+.env.production
+dist/
+package-lock.json
+node_modules/
