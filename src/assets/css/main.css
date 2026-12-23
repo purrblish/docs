@@ -1,14 +1,148 @@
-html {
-  background-color: fuchsia;
+/**
+ * These colors are taken from Catppuccin. The light theme follows Latte, and
+ * the Dark theme follows Mocha.
+ * Please check out https://catppuccin.com and send them love. 🧡
+ */
+
+:root {
+  --background-color: #eff1f5;
+  --footer-background: #181825;
+  --footer-text-color: #a6adc8;
+  --text-color: #4c4f69;
+  --headline-color: #8839ef;
+}
+
+footer {
 }
 
 @media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #1e1e2e;
+    --text-color: #cdd6f4;
+    --headline-color: #cba6f7;
+  }
+
   .astro-code,
   .astro-code span {
-    color: var(--shiki-dark) !important;
     background-color: var(--shiki-dark-bg) !important;
+    color: var(--shiki-dark) !important;
     font-style: var(--shiki-dark-font-style) !important;
     font-weight: var(--shiki-dark-font-weight) !important;
     text-decoration: var(--shiki-dark-text-decoration) !important;
   }
+}
+
+html {
+  font-size: 19px;
+  height: 100%;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: grid;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    avenir next,
+    avenir,
+    segoe ui,
+    helvetica neue,
+    Cantarell,
+    Ubuntu,
+    roboto,
+    noto,
+    helvetica,
+    arial,
+    sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  grid-template-areas: "header" "main" "footer";
+  grid-template-columns: 1fr;
+  grid-template-rows: min-content 1fr min-content;
+  line-height: 1.5;
+  min-height: 100%;
+  row-gap: 20px;
+
+  & > * {
+    min-width: 0;
+  }
+}
+
+header,
+main,
+footer {
+  section {
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 0 2rem;
+  }
+}
+
+header {
+  border-bottom: 2px solid var(--headline-color);
+  grid-area: header;
+  padding: 15px 0;
+
+  nav {
+    align-items: baseline;
+    display: flex;
+    gap: 15px;
+
+    ul {
+      display: flex;
+      gap: 12px;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  @media (max-width: 550px) {
+    nav {
+      flex-direction: column;
+
+      ul {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+  }
+}
+
+main {
+  grid-area: main;
+}
+
+footer {
+  background-color: var(--footer-background);
+  color: var(--footer-text-color);
+  font-size: 0.8rem;
+  grid-area: footer;
+
+  & .rainbow {
+    display: block;
+    height: 4px;
+    width: 100%;
+  }
+}
+
+a {
+  color: var(--text-color);
+
+  &.logo {
+    color: var(--headline-color);
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--headline-color);
 }
