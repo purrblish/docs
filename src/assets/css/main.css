@@ -132,9 +132,21 @@ a {
 
   &.logo {
     color: var(--headline-color);
+    display: flex;
     font-size: 1.2rem;
     font-weight: bold;
+    gap: 7px;
     text-decoration: none;
+
+    span {
+      align-self: baseline;
+    }
+
+    svg {
+      align-self: center;
+      height: 1em;
+      transform: translateY(0.1em);
+    }
   }
 }
 
