@@ -18,7 +18,7 @@ To get an overview of why this project is the way it is, what the project's goal
 
 ## Get started
 
-If you run a server and want to learn how to set up your own instance of Purrblish, check out [the setup docs][docs-setup]. If you are a web developer who wants to publish your content on an existing Purrblish instance, [the deployment docs are your perfect starting point][docs-deploy].
+If you run a server and want to learn how to set up your own instance of Purrblish, check out [the hosting docs][docs-host]. If you are a web developer who wants to publish your content on an existing Purrblish instance, [the publishing docs are your perfect starting point][docs-publish].
 
 &lt;advertisement&gt;If you want to Purrblish something but you do not want to run your own server, check out <a href="https://purrblish.host" target="_blank">purrblish.host</a>, the early-access and request-to-join hosting service run by me, the maintainer of Purrblish. No pressure, though. I won't be disappointed if you go somewhere else, I promise. 🧡&lt;/advertisement&gt;
 
@@ -31,9 +31,9 @@ The code for Purrblish is open to contributions on GitHub: [the main host repo i
 These GitHub repositories are mirrors of ones on my private Forgejo instance, but issues and pull requests on GitHub are welcome. I would love to accept PRs and issues on other instances like Codeberg, but at the moment, handling multiple communication channels is a bit of a hassle. If you'd rather not use GitHub, feel free to [reach out to me via email][sky-mail] and we'll make it work.
 
 [docs-contribute]: /contribute/
-[docs-deploy]: /deploy/
+[docs-host]: /host/
 [docs-philosophy]: /philosophy/
-[docs-setup]: /setup/
+[docs-publish]: /publish/
 [github-cli]: https://github.com/purrblish/cli
 [github-docs]: https://github.com/purrblish/docs
 [github-host]: https://github.com/purrblish/host
