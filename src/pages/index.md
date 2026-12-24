@@ -2,7 +2,7 @@
 layout: "@layouts/Layout.astro"
 ---
 
-# Welcome, human.
+# Welcome, lovely creature.
 
 Purrblish is a somewhat flexible, somewhat opinionated, somewhat minimal webserver designed to host _your_ favorite static websites. Unlike your regular boring old HTTP server, Purrblish also offers you a nice set of simple HTTP APIs to deploy your content without too much of a headache.
 
