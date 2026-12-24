@@ -12,9 +12,9 @@ How simple, you ask? Well, making everything in the current directory your new w
 tar -c . | curl -u "_:$PASSWORD" -T - https://example.com
 ```
 
-But of course, Purrblish also has you covered if you want to update a single file or do a complex delta- pdate.
+But of course, Purrblish also has you covered if you want to update a single file or do a complex delta-update.
 
-To get an overview of why this project is the way it is, what the project's goals are, and also what some of the project's anti-goals are, check the [dedicated Philosophy page][docs-philosophy].
+To get an overview of why this project is the way it is, what the project's goals are, but also what some of the project's anti-goals are, check the [dedicated Philosophy page][docs-philosophy].
 
 ## Get started
 
