@@ -60,6 +60,14 @@ const fullTitle = title ? `${title} - Purrblish` : "Purrblish";
             <li><a href="/philosophy/non-standard-behavior/">Non-standard behavior</a></li>
           </ul>
         </nav>}
+        {Astro.url.pathname.startsWith("/publish/") && <nav id="subnav">
+          Publish:
+          <ul>
+            <li><a href="/publish/">Overview</a></li>
+            <li><a href="/publish/purrpush/">Purrpush</a></li>
+            <li><a href="/publish/http-api/">HTTP API</a></li>
+          </ul>
+        </nav>}
       </section>
     </header>
     <main>

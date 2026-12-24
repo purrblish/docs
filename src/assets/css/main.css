@@ -12,9 +12,6 @@
   --headline-color: #8839ef;
 }
 
-footer {
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
     --background-color: #1e1e2e;

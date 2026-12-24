@@ -1,0 +1,49 @@
+---
+layout: "@layouts/Layout.astro"
+title: "Publishing"
+---
+
+# Publishing to Purrblish
+
+Purrblish offers several ways of getting your content online, depending on how fancy and efficient you want to get:
+
+1. Use the Purrpush CLI tool, a little helper designed to be as efficient as possible. Also available as a ready-made CI action for Forgejo Actions and GitHub Actions!
+2. Package your entire content into a `.tar` archive and send that to the server.
+3. Build your own thing based on the HTTP API.
+
+I would encourage you to use the Purrpush CLI for most cases, but it's really up to you.
+
+## Purrpush CLI tool and CI action
+
+Purrpush is a small command-line tool designed to make publishing content easy and quick. Official builds are available for Linux, macOS, and Windows. Even though it is just a CLI tool and there is no UI yet, I hope it's easy enough to use for most static site authors for now, and I plan to work on better tooling in the future! Check [the dedicated documentation page][docs-purrpush] for installation instructions and detailed usage information. There are a few switches you can adjust to customize the behavior, but in short, deploying a site via the Purrpush CLI tool is as easy as
+
+```bash
+purrpush \
+  --source dist/ \
+  --url https://example.com \
+  --password $PASSWORD
+```
+
+This will only update the files that need updating, and it will also take care of deletions. You can customize which files get skipped by writing a `.purrignore` file that works like the `.gitignore` file you might be familiar with. In addition, the tool automatically builds and uploads brotli-compressed versions of assets where it makes sense, like big CSS and JavaScript files.
+
+A [CI action that works with Forgejo Actions and GitHub Actions][purrpush-deploy-action] is also available, which automatically downloads Purrpush and runs it however you want.
+
+## Package the entire site as a `.tar`
+
+If your site is relatively small and you do not care about uploading as little as possible, you can use a `.tar` archive and an HTTP CLI tool of your choice to upload the archive. Your Purrblish password gets passed to the server as the password of HTTP Basic Authentication, and if you use the `PUT` HTTP method, your entire site gets replaced. As an example, to make everything inside the current directory your new website, you can use:
+
+```bash
+tar -c . | curl -u "_:$PASSWORD" -T - https://example.com
+```
+
+This also works on Windows in a Terminal: just replace `tar` with `tar.exe` and `curl` with `curl.exe`. Note that not all CLI flags might be available on Windows, but the example above works in my tests!
+
+**Tip**: Do not use `tar -c dist/` if you only want to send the `dist` folder! Doing so will actually push the `dist` folder itself as the root directory of the upload, so your site would be live at `https://example.com/dist/`, which is probably not what you want. Instead, go for `tar -C dist/ -c .` - which will first change _into_ the `dist` directory and then upload that. :)
+
+## Direct HTTP API usage
+
+If you only want to upload, update, or delete a single file, or if you want to build your own, more complex tooling to upload content, the Purrblish server offers a more advanced HTTP API. It allows you to inspect the current state of the deployment and offers some mechanisms to update only what you want. Check [the dedicated documentation page][docs-api] for details. This page is already long enough. :)
+
+[docs-api]: /publish/http-api/
+[docs-purrpush]: /publish/purrpush/
+[purrpush-deploy-action]: https://github.com/purrblish/deploy-action
