@@ -13,6 +13,12 @@ Purrblish offers several ways of getting your content online, depending on how f
 
 I would encourage you to use the Purrpush CLI for most cases, but it's really up to you.
 
+### A note: the deployment URL
+
+This documentation uses `https://example.com` as the URL. In general, Purrblish is designed so that you use your actual site as the deployment target. That is, if I want to update the contents of this site, I would push to `https://purrblish.com`. However, this might be an issue if you're deploying a site to Purrblish for the first time and you haven't updated your DNS records yet.
+
+A Purrblish instance can offer a special "deployment host" that takes the site's hostname as the first path segment. For example, I could also deploy this site by pushing to `https://calico-deploy.purrblish.host/purrblish.com/`. Using the deployment host can be a good way to push your content before making the site live. Do note, however, that setting up a deployment host is optional, so some instances might not support it!
+
 ## Purrpush CLI tool and CI action
 
 Purrpush is a small command-line tool designed to make publishing content easy and quick. Official builds are available for Linux, macOS, and Windows. Even though it is just a CLI tool and there is no UI yet, I hope it's easy enough to use for most static site authors for now, and I plan to work on better tooling in the future! Check [the dedicated documentation page][docs-purrpush] for installation instructions and detailed usage information. There are a few switches you can adjust to customize the behavior, but in short, deploying a site via the Purrpush CLI tool is as easy as
