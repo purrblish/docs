@@ -1,4 +1,4 @@
-# the purrblish website
+# the Purrblish website
 
 This project contains the project's website and thus all the documentation for the `purrblish` host and the `purrpush` CLI.
 
