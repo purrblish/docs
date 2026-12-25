@@ -1,8 +1,13 @@
 import { defineConfig } from "astro/config";
+import { unified } from "@astrojs/markdown-remark";
+import rehypeExternalLinks from "rehype-external-links";
 
 export default defineConfig({
   compressHTML: true,
   markdown: {
+    processor: unified({
+      rehypePlugins: [[rehypeExternalLinks, { target: "_blank" }]],
+    }),
     shikiConfig: {
       themes: {
         light: "catppuccin-latte",
