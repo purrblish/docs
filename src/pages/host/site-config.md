@@ -7,7 +7,7 @@ title: "Site configuration"
 
 Purrblish does not allow users to create unknown sites. Instead, each site needs a dedicated config file, called `purrblish.siteconfig.json`.
 
-Sites are organized in sub-folders of the configured root directory. Each website is located in the directory that is the `Host` header, lowercased, and with ports stripped. That is, a site `http://example.com` would be located in `$ROOT_DIR/example.com`, and a request to `https://purrblish.com:1234` would be routed into `$ROOT_DIR/purrblish.com`. The `purrblish.siteconfig.json` file should be located directly inside that directory.
+Sites are organized in sub-folders of the configured root directory. Each website is located in the directory named after the `Host` header, lowercased and with the port stripped. That is, the site `http://example.com` would be located in `$ROOT_DIR/example.com`, and a request to `https://purrblish.com:1234` would be routed to `$ROOT_DIR/purrblish.com`. The `purrblish.siteconfig.json` file should be located directly inside that directory.
 
 ## Basic configuration
 
@@ -21,13 +21,13 @@ Sites are organized in sub-folders of the configured root directory. Each websit
 }
 ```
 
-If located at `$ROOT_DIR/example.com/purrblish.siteconfig.json`, it would mean that deployed contents of that site are accessible to the public, and new deployments can also be made. The password in this case is `hunter2`, very creative. Note that multiple passwords can be provided if needed. If one of those two boolean fields is missing, a default value of `false` is assumed.
+If located at `$ROOT_DIR/example.com/purrblish.siteconfig.json`, it would mean that the deployed contents of that site are accessible to the public, and new deployments can also be made. The password in this case is `hunter2` (very creative). Note that multiple passwords can be provided if needed. If one of those two boolean fields is missing, a default value of `false` is assumed.
 
-Changes to the config file get applied in real-time, it's not needed to restart the Purrblish server.
+Changes to the config file get applied in real time, so there is no need to restart the Purrblish server.
 
 ## Generating passwords
 
-The passwords in the config file follow Ulrich Drepper's Unix `sha256crypt`/`sha512crypt` specifications. If the `openssl` binary is available, you can generate the passwords with
+The passwords in the config file follow Ulrich Drepper's Unix `sha256crypt`/`sha512crypt` specifications. If the `openssl` binary is available, you can generate the password hashes with:
 
 - `openssl passwd -5` for SHA-256
 - `openssl passwd -6` for SHA-512
@@ -36,7 +36,7 @@ Other algorithms, like `-apr1`, are not supported. If you need to create a passw
 
 ## Whole-domain redirects
 
-Purrblish has one special-case support in its site config: Cases where you want to redirect a whole domain to another. This can be useful if you, for example, want to redirect `www.example.com` to `example.com`. To achieve that, create the host directory and create a `purrblish.siteconfig.json` file with contents like
+Purrblish supports one special case in its site config: cases where you want to redirect a whole domain to another one. This can be useful if you, for example, want to redirect `www.example.com` to `example.com`. To achieve that, create the host directory and create a `purrblish.siteconfig.json` file with contents like:
 
 ```json
 {
@@ -48,6 +48,6 @@ Purrblish has one special-case support in its site config: Cases where you want 
 }
 ```
 
-In this example, deployments to the site are not possible, and all requests to the site are redirected to `example.com` with a `301` redirect. The whole-site redirect engine supports the same redirect codes [as the redirects configured by a user in `purrblish.redirects.json`][docs-redirects].
+In this example, deployments to the site are not possible, and all requests to the site are redirected to `example.com` with a `301` redirect. The whole-domain redirect engine supports the same redirect codes [as user-configured redirects in `purrblish.redirects.json`][docs-redirects].
 
 [docs-redirects]: /publish/redirects/
