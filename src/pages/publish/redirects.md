@@ -26,7 +26,7 @@ Redirect rules are evaluated _at the end of processing a request_. This means th
     "destination": "/new-page/",
     "code": 301
   }
-}
+]
 ```
 
 ## URL matching
