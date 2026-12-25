@@ -24,17 +24,9 @@ If you run a server and want to learn how to set up your own instance of Purrbli
 
 ## Code and contributions
 
-Please check out [the contribution docs][docs-contribute] before doing anything else.
-
-The code for Purrblish is open to contributions on GitHub: [the main host repo is at `purrblish/host`][github-host], the little [deployment CLI tool is at `purrblish/cli`][github-cli], and this website with all documentation is at [`purrblish/docs`][github-docs].
-
-These GitHub repositories are mirrors of ones on my private Forgejo instance, but issues and pull requests on GitHub are welcome. I would love to accept PRs and issues on other instances like Codeberg, but at the moment, handling multiple communication channels is a bit of a hassle. If you'd rather not use GitHub, feel free to [reach out to me via email][sky-mail] and we'll make it work.
+Contributions of any kind are more than welcome. However, I ask you to please check out [the contribution docs][docs-contribute] before doing anything else.
 
 [docs-contribute]: /contribute/
 [docs-host]: /host/
 [docs-philosophy]: /philosophy/
 [docs-publish]: /publish/
-[github-cli]: https://github.com/purrblish/cli
-[github-docs]: https://github.com/purrblish/docs
-[github-host]: https://github.com/purrblish/host
-[sky-mail]: mailto:sky@purrblish.com
