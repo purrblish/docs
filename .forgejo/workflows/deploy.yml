@@ -1,0 +1,27 @@
+name: deploy
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: https://code.schub.bar/actions/checkout@v7
+      - uses: https://code.schub.bar/actions/setup-node@v6
+        with:
+          node-version: 26
+      - name: build
+        run: |
+          echo "Installing and building..."
+          npm i && npm run build
+        env:
+          PUBLIC_SITE_ADDRESS: ${{ vars.PUBLIC_SITE_ADDRESS }}
+      - uses: https://code.schub.bar/purrblish/purrpush-deploy-action@v26.12.0
+        with:
+          url: ${{ vars.PURRPUSH_URL }}
+          password: ${{ secrets.PURRPUSH_PASSWORD }}
+          source: dist

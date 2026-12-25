@@ -1,10 +1,15 @@
-# the Purrblish website
+# The Purrblish website
 
 This project contains the project's website and thus all the documentation for the `purrblish` host and the `purrpush` CLI.
 
 ## Running locally
 
-[ToDo]
+This site is just a relatively simple Astro project. As such, you need to have a current version of NodeJS installed, but nothing else. After cloning the repository,
+
+1. `npm install`
+2. `npm run dev`
+
+and you'll have a local preview running in the URL shown in your terminal.
 
 ## License
 
