@@ -59,14 +59,14 @@ Purrblish is a Rust project. Building is only tested with the latest stable rele
 
 [docker-compose-example]: https://github.com/purrblish/docker-compose-example
 [docs-site-config]: /host/site-config/
-[download-linux-amd64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-linux-amd64.zip.pgp
-[download-linux-amd64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-linux-amd64.zip.sha256
-[download-linux-amd64]: https://statics.purrblish.com/host/26.12.0/purrblish-linux-amd64.zip
-[download-macos-aarch64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-macos-aarch64.zip.pgp
-[download-macos-aarch64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-macos-aarch64.zip.sha256
-[download-macos-aarch64]: https://statics.purrblish.com/host/26.12.0/purrblish-macos-aarch64.zip
-[download-windows-x86_64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-windows-x86_64.zip.pgp
-[download-windows-x86_64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-windows-x86_64.zip.sha256
-[download-windows-x86_64]: https://statics.purrblish.com/host/26.12.0/purrblish-windows-x86_64.zip
+[download-linux-amd64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-linux-amd64.zip.pgp
+[download-linux-amd64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-linux-amd64.zip.sha256
+[download-linux-amd64]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-linux-amd64.zip
+[download-macos-aarch64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-macos-aarch64.zip.pgp
+[download-macos-aarch64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-macos-aarch64.zip.sha256
+[download-macos-aarch64]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-macos-aarch64.zip
+[download-windows-x86_64-pgp]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-windows-x86_64.zip.pgp
+[download-windows-x86_64-sha256]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-windows-x86_64.zip.sha256
+[download-windows-x86_64]: https://statics.purrblish.com/host/26.12.0/purrblish-26.12.0-windows-x86_64.zip
 [pubkey-sky]: /pubkey-sky.txt
 [source]: https://github.com/purrblish/host

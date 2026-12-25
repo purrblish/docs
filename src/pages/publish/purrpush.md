@@ -60,15 +60,15 @@ The `latest` tag always points to the latest stable release. Individual version 
 
 For Forgejo Actions and GitHub Actions, a ready-made step is available at [`purrblish/deploy-action`][purrpush-deploy-action]. The available inputs are a 1:1 match for the flags documented above. Check that repository's `README.md` for details.
 
-[download-linux-amd64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-linux-amd64.zip
-[download-linux-amd64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-linux-amd64.zip.sha256
-[download-linux-amd64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-linux-amd64.zip.pgp
-[download-macos-aarch64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-macos-aarch64.zip
-[download-macos-aarch64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-macos-aarch64.zip.sha256
-[download-macos-aarch64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-macos-aarch64.zip.pgp
-[download-windows-x86_64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-windows-x86_64.zip
-[download-windows-x86_64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-windows-x86_64.zip.sha256
-[download-windows-x86_64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-windows-x86_64.zip.pgp
+[download-linux-amd64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-linux-amd64.zip
+[download-linux-amd64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-linux-amd64.zip.sha256
+[download-linux-amd64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-linux-amd64.zip.pgp
+[download-macos-aarch64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-macos-aarch64.zip
+[download-macos-aarch64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-macos-aarch64.zip.sha256
+[download-macos-aarch64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-macos-aarch64.zip.pgp
+[download-windows-x86_64]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-windows-x86_64.zip
+[download-windows-x86_64-sha256]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-windows-x86_64.zip.sha256
+[download-windows-x86_64-pgp]: https://statics.purrblish.com/purrpush/26.12.0/purrpush-26.12.0-windows-x86_64.zip.pgp
 [pubkey-sky]: /pubkey-sky.txt
 [source]: https://github.com/purrblish/cli
 [purrpush-deploy-action]: https://github.com/purrblish/deploy-action
