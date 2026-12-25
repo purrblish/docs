@@ -50,6 +50,17 @@ This also works on Windows in a Terminal: just replace `tar` with `tar.exe` and 
 
 If you only want to upload, update, or delete a single file, or if you want to build your own, more complex tooling to upload content, the Purrblish server offers a more advanced HTTP API. It allows you to inspect the current state of the deployment and offers some mechanisms to update only what you want. Check [the dedicated documentation page][docs-api] for details. This page is already long enough. :)
 
+## A note: pre-compressed assets
+
+Purrblish does not do on-the-fly compression of assets like CSS or JavaScript files. If you use the Purrpush tool, compression gets handled by default, but if you build your own archive or upload tool, compression is your responsibility. Luckily, it's easy!
+
+The server supports three alternate encodings: brotli, zstandard, and gzip. To provide pre-compressed assets, simply upload the compressed version with the original file name plus the file extension `.br`, `.zst`, or `.gz` respectively. For example, if you upload a file `main.css`, you can also upload `main.css.br`, and the server will automatically serve the compressed version if the browser requests it. If you push a file with one of those extensions but there is no matching base file, the file will simply be treated as a normal upload, and no automagic alternate encoding handling is done.
+
+If you use [custom response headers][docs-response-headers], headers for the base file will be used when serving pre-compressed assets. That is, if you have a custom header for `meow.txt`, and the browser requests the brotli-compressed version of that file which you uploaded as `meow.txt.br`, the header rule matching `meow.txt` will be used.
+
+Deleting the base version of a file does not automatically delete its pre-compressed versions. You have to take care of that yourself.
+
 [docs-api]: /publish/http-api/
 [docs-purrpush]: /publish/purrpush/
+[docs-response-headers]: /publish/response-headers/
 [purrpush-deploy-action]: https://github.com/purrblish/deploy-action
