@@ -20,7 +20,7 @@ To get an overview of why this project is the way it is, what the project's goal
 
 If you run a server and want to learn how to set up your own instance of Purrblish, check out [the hosting docs][docs-host]. If you are a web developer who wants to publish your content on an existing Purrblish instance, [the publishing docs are your perfect starting point][docs-publish].
 
-&lt;advertisement&gt;If you want to Purrblish something but you do not want to run your own server, check out <a href="https://purrblish.host" target="_blank">purrblish.host</a>, the early-access and request-to-join hosting service run by me, the maintainer of Purrblish. No pressure, though. I won't be disappointed if you go somewhere else, I promise. 🧡&lt;/advertisement&gt;
+&lt;advertisement&gt;I, the maintainer of Purrblish, also run <a href="https://purrblish.host" target="_blank">purrblish.host</a>, a small hosting service in early access. It is **not open to everyone**: I am somewhat picky about the kinds of content I want to host. It is mainly intended for lovely creatures who cannot run their own server, or only run one to host their website. If that sounds like you, check out <a href="https://purrblish.host/join/" target="_blank">how to join</a>. 🧡&lt;/advertisement&gt;
 
 ## Code and contributions
 
