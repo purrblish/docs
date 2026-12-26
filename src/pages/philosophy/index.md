@@ -5,9 +5,7 @@ title: "Project philosophy"
 
 # Purrblish's philosophy
 
-<!-- [ToDo] link personal blog post when ready -->
-
-Purrblish is a project that grew out of a personal frustration with my old way of hosting and deploying static sites. It's designed to fit a specific set of use cases and nothing more. Since this is a solo-dev project for now, I decided to keep the scope limited so I actually have a chance of maintaining the codebase in the future.
+Purrblish is a project that grew out of a [personal frustration with my old way of hosting and deploying static sites][personal-blog-post]. It's designed to fit a specific set of use cases and nothing more. Since this is a solo-dev project for now, I decided to keep the scope limited so I actually have a chance of maintaining the codebase in the future.
 
 These are some of the core principles I set up:
 
@@ -75,3 +73,4 @@ Maybe, in the future, I might add support for deploying another runtime next to 
 
 [git-pages]: https://codeberg.org/git-pages/git-pages
 [mdn-accept-language]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Accept-Language
+[personal-blog-post]: https://overengineer.dev/blog/2026/12/26/static-site-hosting/
